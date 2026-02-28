@@ -94,8 +94,9 @@ Optional model overrides:
 
 ## Notes
 
-- This repository contains legacy AgentOS references in some scripts/docs (`quickstart.py`, `validate.py`, parts of `agents/`).
+- This repository contains legacy SaudiGPT references in some scripts/docs (`quickstart.py`, `validate.py`).
 - A detailed codebase status and known issues list is in `PROJECT_STATUS.md`.
+
 
 
 
